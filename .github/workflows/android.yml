@@ -58,7 +58,7 @@ jobs:
         run: sdkmanager 'platforms;android-37.0' 'build-tools;36.0.0'
 
       - name: Configure Gradle and validate wrapper
-        uses: gradle/actions/setup-gradle@8da46b539cd8fe6ab27ca75128919a18d757604c # v6
+        uses: gradle/actions/setup-gradle@e8fca55a592a1b6a1217db26eec54c8faaf5aceb # v6
 
       - name: Run JVM tests, Android lint and debug build
         run: ./gradlew --no-daemon :core:test :app:testDebugUnitTest :app:lintDebug :app:assembleDebug
@@ -99,7 +99,7 @@ jobs:
         run: sdkmanager 'platforms;android-37.0' 'build-tools;36.0.0'
 
       - name: Configure Gradle and validate wrapper
-        uses: gradle/actions/setup-gradle@8da46b539cd8fe6ab27ca75128919a18d757604c # v6
+        uses: gradle/actions/setup-gradle@e8fca55a592a1b6a1217db26eec54c8faaf5aceb # v6
 
       - name: Build device-test APKs before starting the emulator
         # Keep CI guest tests independent of hosted credentials and network.
